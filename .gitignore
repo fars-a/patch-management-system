@@ -1,0 +1,94 @@
+# =========================
+# React Frontend
+# =========================
+patch-dashboard/node_modules/
+patch-dashboard/dist/
+patch-dashboard/build/
+patch-dashboard/.env
+patch-dashboard/.env.*
+
+# =========================
+# Spring Boot Backend
+# =========================
+patchserver/target/
+patchserver/.idea/
+patchserver/*.iml
+patchserver/.classpath
+patchserver/.project
+patchserver/.settings/
+patchserver/logs/
+patchserver/*.log
+
+# Maven Wrapper (KEEP if you use it)
+# !patchserver/.mvn/
+# !patchserver/mvnw
+# !patchserver/mvnw.cmd
+
+# =========================
+# Java Client / Agent
+# =========================
+PatchAgent/bin/
+PatchAgent/out/
+PatchAgent/target/
+PatchAgent/*.class
+
+# =========================
+# Deployment Artifacts
+# =========================
+*.jar
+*.war
+*.ear
+
+# =========================
+# Patch Files & Dynamic Content
+# =========================
+**/patch_files/
+**/client_updates/
+**/uploads/
+
+# =========================
+# Executables
+# =========================
+*.exe
+*.msi
+
+# =========================
+# IDE Files
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+application-local.properties
+application-dev.properties
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.bak
+
+# =========================
+# Generated Runtime Output
+# =========================
+PatchAgentOutput/
+runtime/
+legal/
+conf/
