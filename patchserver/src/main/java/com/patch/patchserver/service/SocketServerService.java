@@ -40,7 +40,7 @@ public class SocketServerService {
     public static Map<String, ClientInfo> clientMap = Collections.synchronizedMap(new HashMap<>());
     public static Set<String> blockedClients = Collections.synchronizedSet(new HashSet<>());
 
-    private static final String SERVER_IP = "http://192.168.0.101:8080";
+    private static final String SERVER_IP = "";
 
     public static String getFileChecksum(File file) {
         try {
